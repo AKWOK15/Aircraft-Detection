@@ -1,0 +1,13 @@
+/outputs
+/test
+/test_label
+/test_labeled_output
+/test_resize
+/train
+/train_resize
+/train
+/val
+/val_resize
+/__pycache__
+/C5
+/Z19
